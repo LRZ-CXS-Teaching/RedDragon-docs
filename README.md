@@ -118,7 +118,7 @@ More details in the [hardware-specs.md](./hardware-specs.md) file.
 RedDragon offers many scientific applications out-of-the-box for its users, via 3 sources:
 
 1. [EESSI](<https://www.eessi.io/>) (European Environment for Scientific Software Installations), located at `/cvmfs/software.eessi.io`
-2. local Spack installation, located at `/custom_software_rocky/spack`
+2. local [Spack](<https://spack.io/>) installation, located at `/custom_software_rocky/spack`
 3. custom conda envs, located at `/custom_software/miniforge3/envs`
 
 <br>
